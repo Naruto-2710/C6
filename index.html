@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Magical Code Quest - Final Battle</title>
+
+    <style>
+        body {
+            background-color: black;
+            color: gold;
+            font-family: Georgia, serif;
+            text-align: center;
+            padding: 60px;
+        }
+
+        input {
+            padding: 8px;
+            width: 200px;
+            border-radius: 6px;
+            border: none;
+            margin: 10px;
+        }
+
+        button {
+            padding: 12px 25px;
+            margin-top: 20px;
+            border-radius: 8px;
+            border: none;
+            background-color: gold;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        #result {
+            margin-top: 30px;
+            font-size: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>⚔️ Final Level Unlocked ⚔️</h1>
+<hr>
+
+<p>
+You are ready to confront Lord Voldemort.
+</p>
+
+<p>
+To claim victory, answer the three final questions correctly!
+</p>
+
+<p>
+You are moments away from victory. Stay focused—
+one wrong move could change the outcome.
+</p>
+
+<hr>
+
+<h3>Question 1:</h3>
+<p>Solve: (84÷7+6)×(18-11)-8×8+15+((202×202)-(198×198)) </p>
+<input type="text" id="q1">
+
+<h3>Question 2:</h3>
+<pA can complete a task in 10 days.
+How many days will A take to complete 50% of the work?</p>
+<input type="text" id="q2">
+
+<h3>Question 3:</h3>
+<p>In College, how many branches are there?</p>
+<input type="text" id="q3">
+
+<br><br>
+<button onclick="checkAnswers()">Defeat the Dark Lord</button>
+
+<div id="result"></div>
+
+<script>
+
+function checkAnswers() {
+
+    var a1 = document.getElementById("q1").value.trim();
+    var a2 = document.getElementById("q2").value.trim();
+    var a3 = document.getElementById("q3").value.trim();
+
+    var correct1 = "1677";
+    var correct2 = "5";
+    var correct3 = "6";  // ⚠️ CHANGE THIS if your college has different number
+
+    if(a1 === correct1 && a2 === correct2 && a3 === correct3) {
+
+        document.getElementById("result").innerHTML =
+        "<h2>✨ Victory! ✨</h2>" +
+        "<p>You have defeated Lord Voldemort.</p>" +
+        "<p>The wizarding world is safe once again.</p>" +
+        "<p>🏆 Congratulations, Champion of the Magical Code Quest! 🏆</p>";
+
+    } else {
+
+        document.getElementById("result").innerHTML =
+        "<h2>❌ The Dark Lord Still Stands...</h2>" +
+        "<p>You made a mistake. Regain your focus and try again.</p>";
+    }
+}
+
+</script>
+
+</body>
+</html>
